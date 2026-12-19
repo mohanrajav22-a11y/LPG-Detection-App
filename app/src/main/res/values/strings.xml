@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart LPG Monitor</string>
+    <string name="notification_channel_leakage_name">Emergency Leakage Alerts</string>
+    <string name="notification_channel_leakage_desc">High-priority alarms when LPG gas leakage is detected</string>
+    <string name="notification_channel_general_name">Gas Level &amp; Device Alerts</string>
+    <string name="notification_channel_general_desc">Low gas, critical gas, device offline, and sensor health alerts</string>
+</resources>

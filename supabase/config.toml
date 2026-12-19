@@ -1,0 +1,44 @@
+project_id = "smart-lpg-monitor"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+enable_signup = true
+
+[auth.email]
+enabled = true
+enable_confirmations = false
+
+[functions.register-device]
+verify_jwt = true
+
+[functions.pair-device]
+verify_jwt = true
+
+[functions.rotate-device-token]
+verify_jwt = true
+
+[functions.update-device-config]
+verify_jwt = true
+
+[functions.esp32-pairing-init]
+verify_jwt = false
+
+[functions.esp32-pairing-poll]
+verify_jwt = false
+
+[functions.get-device-config]
+verify_jwt = false
+
+[functions.ingest-sensor-reading]
+verify_jwt = false
+
+[functions.check-offline-devices]
+verify_jwt = false

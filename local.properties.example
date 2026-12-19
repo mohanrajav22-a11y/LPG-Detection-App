@@ -1,0 +1,11 @@
+# Copy this file to local.properties and fill in your actual values.
+# NEVER commit local.properties or google-services.json with production secrets.
+sdk.dir=C\:\\Users\\mohan\\AppData\\Local\\Android\\Sdk
+
+# Supabase Project Configuration (public anon key only; NEVER put service_role key here)
+SUPABASE_URL=https://YOUR_PROJECT_REF.supabase.co
+SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
+
+# Customer Support Configuration
+SUPPORT_EMAIL=[INSERT STARTUP SUPPORT EMAIL]
+SUPPORT_COMPANY_NAME=Smart LPG Monitor
